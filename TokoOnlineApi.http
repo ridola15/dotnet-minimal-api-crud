@@ -1,0 +1,14 @@
+@TokoOnlineApi_HostAddress = http://localhost:5202
+
+GET {{TokoOnlineApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+### Tambah Produk Baru
+POST http://localhost:5202/api/produk
+Content-Type: application/json
+
+{
+    "nama" : Sendal Swallow",
+    "harga" : 4000000,
+    "stok" : 5
+}
